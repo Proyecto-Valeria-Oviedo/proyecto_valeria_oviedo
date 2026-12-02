@@ -170,7 +170,7 @@ erDiagram
         numeric latitud
         numeric longitud
     }
-
+```
 
 
 
