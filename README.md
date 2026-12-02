@@ -1,6 +1,7 @@
 # proyecto_valeria_oviedo
 
 # Análisis y Normalización de Carpetas de Investigación (FGJ CDMX)
+Valeria Yhelenna Oviedo Valle
 
 ## Enlace al conjunto de datos original
 * **Fuente directa:** [Portal de Datos Abiertos de la Ciudad de México - Carpetas de investigación FGJ]([https://datos.cdmx.gob.mx/dataset/carpetas-de-investigacion-fgj-de-la-ciudad-de-mexico](https://datos.cdmx.gob.mx/dataset/carpetas-de-investigacion-fgj-de-la-ciudad-de-mexico/resource/35e87ce4-8e40-4de4-8dac-0b59645c13eb)) *(ajusta el enlace si descargaste un año o versión específica)*.
