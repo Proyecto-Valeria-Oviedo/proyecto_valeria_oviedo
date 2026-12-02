@@ -211,3 +211,27 @@ El **63.41%** de los robos se concentra entre las 12:00 y las 23:59 horas.
 - Las **10 fiscalías principales** concentran el **45.22%** de todas las carpetas de la ciudad.
 - La **Agencia de Denuncia Digital** ocupa el #1 individual con **150,858 carpetas (7.19%)**, confirmando la adopción del canal digital.
 - Se observa duplicidad de nomenclatura territorial (ej. `INVESTIGACIÓN EN IZTAPALAPA` y `FISCALÍA DE INVESTIGACIÓN TERRITORIAL EN IZTAPALAPA`) derivada de la transición institucional de PGJ a FGJ; sumando ambas denominaciones, Iztapalapa y Cuauhtémoc concentran más del 21% de la carga operativa total.
+
+
+
+## Etapa 5: API REST con FastAPI (`api/main.py`)
+
+Se implementó una API REST conectada directamente a PostgreSQL (`proyecto_final`) sobre el esquema normalizado en 4FN, utilizando `FastAPI`, `psycopg2` y variables de entorno (`.env`) para resguardar credenciales.
+
+### Endpoints disponibles
+| Método | Ruta | Descripción |
+| :--- | :--- | :--- |
+| `GET` | `/` | Estado de la API y listado de rutas disponibles. |
+| `GET` | `/alcaldias` | Catálogo completo de alcaldías registradas. |
+| `GET` | `/resumen/anual` | Evolución anual de carpetas y variación porcentual interanual (YoY). |
+| `GET` | `/delitos/top` | Top delitos más frecuentes (con filtros opcionales `alcaldia` y `limit`). |
+| `GET` | `/carpetas/{id_carpeta}` | Detalle completo de una carpeta reconstruido mediante `JOIN`s entre catálogos. |
+
+### Ejecución local
+1. Instalar dependencias:
+   ```bash
+   python3 -m pip install -r requirements.txt
+
+
+
+
